@@ -1,0 +1,26 @@
+ANDREZA LIMA — VERSÃO 2 COM DEPOIMENTO EM VÍDEO
+
+Abra index.html no navegador para visualizar o site.
+
+Três vídeos de estudantes foram integrados à seção “Experiências de quem já estudou”, em formato vertical, com controles nativos e sem reprodução automática.
+
+Os depoimentos são identificados como Taíssa Jardim, Yasmin e Odilardo Neto. Antes de publicar o site publicamente, confirme que há autorização para divulgar o vídeo. Se necessário, substitua/remova o arquivo assets/depoimento-aluna.mp4 e a seção correspondente do HTML.
+
+Estrutura:
+- index.html
+- assets/andreza-com-turma.webp
+- assets/andreza-principal.webp
+- assets/depoimento-aluna.mp4
+- assets/depoimento-capa.jpg
+- assets/depoimento-aluna-2.mp4
+- assets/depoimento-capa-2.jpg
+- assets/depoimento-odilardo.mp4
+- assets/depoimento-capa-3.jpg
+- assets/acompanhamento-1.webp
+- assets/acompanhamento-2.webp
+- assets/nota-lorena.webp
+- assets/nota-aline.webp
+- assets/nota-danielle.webp
+- assets/enem2025-1.webp
+- assets/enem2025-2.webp
+- assets/enem2025-3.webp
