@@ -437,6 +437,73 @@
     .photo-lightbox-close:focus-visible,.unit-photo:focus-visible{outline:3px solid #f8d978;outline-offset:4px}
     .photo-lightbox-caption{position:absolute;left:20px;right:20px;bottom:14px;text-align:center;color:#fff;font-size:14px}
     @media(prefers-reduced-motion:reduce){.unit-photo{transition:none}}
+  
+
+    /* Refinamento mobile: preserva a identidade visual e melhora leitura/toque. */
+    @media (max-width: 650px) {
+      html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+      .container { width: calc(100% - 32px); max-width: 520px; }
+      .nav { min-height: 66px; gap: 10px; }
+      .brand { min-width: 0; gap: 8px; }
+      .brand-photo { width: 42px; height: 42px; flex-basis: 42px; }
+      .brand span:last-child { font-size: 14px; }
+      .brand small { font-size: 9px; letter-spacing: .1em; }
+      .menu-toggle { min-width: 44px; min-height: 44px; display: grid; place-items: center; padding: 8px 12px; flex: 0 0 auto; }
+      .nav-links { max-height: calc(100vh - 76px); overflow-y: auto; }
+
+      .hero { padding: 44px 0 54px; }
+      .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+      .hero-grid > div:first-child { min-width: 0; }
+      .hero h1, h1 { max-width: 100%; font-size: clamp(34px, 9vw, 42px); line-height: 1.08; }
+      .hero-copy { max-width: none; font-size: 15.5px; line-height: 1.65; }
+      .eyebrow { font-size: 10px; letter-spacing: .12em; }
+      .hero-actions { gap: 12px; }
+      .hero-actions .btn { width: 100%; min-height: 48px; }
+      .hero-photo-wrap { width: min(82%, 300px); }
+      .photo-note { left: -10px; bottom: 18px; max-width: 170px; padding: 12px 14px; font-size: 12px; }
+
+      .section { padding: 56px 0; }
+      .section-heading { margin-bottom: 28px; }
+      .section-heading h2, .about-copy h2, .enroll-copy h2 { font-size: clamp(28px, 8vw, 36px); line-height: 1.15; }
+      .units-location-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      .class-location { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; gap: 14px; padding: 14px; }
+      .unit-photo { width: 96px; height: 84px; flex: 0 0 96px; border-radius: 12px; }
+      .class-location > div { min-width: 0; }
+      .class-location strong { font-size: 14px; }
+      .class-location p { font-size: 12.5px; overflow-wrap: anywhere; }
+      .class-location .map-link { margin-left: 0; white-space: normal; }
+
+      .class-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      .class-card { min-height: 0; padding: 22px; }
+      .class-card h3 { font-size: 26px; }
+      .class-card p { font-size: 14px; }
+      .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .skill { min-height: 0; padding: 17px 14px; }
+      .skill h3 { font-size: 17px; }
+      .skill p { font-size: 12.5px; }
+
+      .score-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .score-grid img { border-radius: 14px; }
+      .testimonial-grid-featured { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+      .testimonial-grid-featured .testimonial-video-card { grid-column: auto; }
+      .testimonial-video { width: 100%; max-height: min(66vh, 500px); }
+      .location-video-frame { max-height: 58vh; }
+      .mentoring-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      .faq-list summary { min-height: 44px; padding: 12px 32px 12px 0; }
+      .direct-contact-card { padding: 24px 18px; }
+      .direct-whatsapp { min-height: 48px; }
+      .footer-inner { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; }
+      .developer-credit { margin-top: 6px; }
+      .floating-whatsapp { right: 12px; bottom: 12px; min-height: 46px; padding: 12px 14px; }
+    }
+    @media (max-width: 390px) {
+      .cards, .score-grid { grid-template-columns: minmax(0, 1fr); }
+      .unit-photo { width: 84px; height: 76px; flex-basis: 84px; }
+      .class-location { grid-template-columns: 84px minmax(0, 1fr); gap: 12px; }
+      .hero h1, h1 { font-size: clamp(32px, 9vw, 36px); }
+    }
+
   </style>
 </head>
 <body>
@@ -587,7 +654,7 @@
               <source src="assets/depoimento-aluna-2.mp4" type="video/mp4">
               Seu navegador não consegue reproduzir este vídeo.
             </video>
-            <div class="testimonial-video-caption"><strong>Nossa aluna Yasmin</strong><p>Aprendeu a construir bons argumentos, fez um ótimo Enem e ganhou confiança no próprio potencial.</p></div>
+            <div class="testimonial-video-caption"><strong>Nossa aluna Yasmin Meireles </strong><p>Aprendeu a construir bons argumentos, fez um ótimo Enem e ganhou confiança no próprio potencial.</p></div>
           </article>
           <article class="testimonial-video-card">
             <div class="testimonial-video-heading"><span class="video-kicker">Depoimento em vídeo</span><span class="video-duration">54 s</span></div>
